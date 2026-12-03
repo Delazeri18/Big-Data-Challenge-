@@ -8,7 +8,8 @@ Propor uma arquitetura para a venda de ingressos de um evento de grande porte, c
 
 ## 2. Diagrama da arquitetura
 
-![Diagrama da arquitetura](arquitetura.png)
+<img width="1600" height="800" alt="image" src="https://github.com/user-attachments/assets/a2f06550-036b-4af0-a22d-7fbadd7fdf92" />
+
 
 ## 3. Componentes e responsabilidades
 
